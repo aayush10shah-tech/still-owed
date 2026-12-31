@@ -1,0 +1,45 @@
+{
+ "problem": [
+  [
+   "91%",
+   "of colleges leave out the net price or make it look lower (GAO estimate, 2022)"
+  ],
+  [
+   "11 ways",
+   "of working out what a student pays, in 211 offers for fall 2025 (uAspire)"
+  ],
+  [
+   "136 names",
+   "for one federal loan. 24 never say “loan” (New America and uAspire, 2018)"
+  ]
+ ],
+ "test": [
+  [
+   "39 of 50",
+   "aid types right on the first run, on published offers it had never seen"
+  ],
+  [
+   "49 of 50",
+   "yearly amounts right"
+  ],
+  [
+   "0",
+   "loans or jobs counted as free money"
+  ]
+ ],
+ "plan": [
+  [
+   "Free",
+   "for families, always. No ads, no lenders, no data sold."
+  ],
+  [
+   "$199",
+   "a school a year: a test price, not a sale. Three free pilots this spring."
+  ]
+ ],
+ "end": [
+  "A reading aid, not financial advice.",
+  "Made with the assistance of Claude Code. Synthetic voice.",
+  "aayush10shah-tech.github.io/still-owed"
+ ]
+}
