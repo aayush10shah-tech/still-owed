@@ -1,0 +1,4 @@
+import { parse } from '../js/parse.js'; import { analyze } from '../js/analyze.js'; import { SAMPLES } from '../js/samples.js';
+import { readFileSync } from 'node:fs';
+const show = (n, t) => { const p = parse(t), a = analyze(p); console.log('\n##', n); for (const i of p.items) console.log(i.type.padEnd(7), String(i.amount).padStart(9), i.how.padEnd(6), i.label, i.under ? `[${i.under}]` : ''); console.log('SKIP', p.skipped.map((s) => s.text.slice(0, 80))); const { gift, loan, plus, work, coa, net, missing, score, flags } = a; console.log({ gift, loan, plus, work, coa, net, missing, score, flags }); console.log(a.claims.map((c) => [c.label, c.amount, c.solved, c.fair])); if (process.argv[3]) console.log(a.checks.map((c) => `${c.pass ? 'ok ' : 'NO '} ${c.name}: ${c.note}`).join('\n'), a.ask); };
+if (process.argv[2] === 'samples') for (const s of SAMPLES) show(s.name, s.text); else for (const f of process.argv.slice(2)) show(f, readFileSync(f, 'utf8'));
