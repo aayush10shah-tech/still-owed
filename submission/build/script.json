@@ -1,0 +1,33 @@
+[
+ {"scene":"title","pre":0.6,"lines":[["This is Still Owed, by Aayush Shah.",0.6]]},
+ {"scene":"hook","pre":0.3,"lines":[
+  ["A college sends you this letter. It says you're almost covered. Only $1,900 left to pay.",0.6],
+  ["But the real price is at least $30,900 a year.",0.5],
+  ["The letter took off student loans, a loan your parent would need, and pay from a job you don't have yet.",0.7]]},
+ {"scene":"problem","pre":0.3,"lines":[
+  ["This is common. The Government Accountability Office estimates that 91% of colleges leave out the net price, or make it look lower than it is.",0.4],
+  ["In 2025, uAspire found eleven different ways of working out what a student pays.",0.4],
+  ["And an earlier study found 136 names for one federal loan. 24 of them never say loan.",0.7]]},
+ {"scene":"read","pre":0.3,"lines":[
+  ["Still Owed reads the letter for you. Green is free money. Pink and orange are loans. Yellow is a job.",0.5],
+  ["This line just says, Direct Unsubsidized L. It never says loan. So the page tells you why it is one. If it's wrong, you can change it.",0.7]]},
+ {"scene":"clear","pre":0.2,"lines":[
+  ["Then it rewrites the letter the way it should have been written. The whole cost, the free money, your price, and then the ways to pay it.",0.6]]},
+ {"scene":"checks","pre":0.2,"lines":[
+  ["It checks the letter against ten federal best practices. This one does 1 of 10.",0.5],
+  ["And it writes the questions to send to the aid office.",0.6]]},
+ {"scene":"compare","pre":0.2,"lines":[
+  ["Side by side, the letters say Ashgrove is cheaper. It costs more than twice as much.",0.7]]},
+ {"scene":"real","pre":0.2,"lines":[
+  ["Those colleges are made up. This is a real sample letter, published by the University of South Florida. I choose the PDF, and it's read right here. Nothing is uploaded.",0.8],
+  ["It even notices that the letter's own lines don't add up to the price it gives.",0.8]]},
+ {"scene":"test","pre":0.3,"lines":[
+  ["I tested it on 50 lines from six published offers it had never seen. The first run got 39 types and 49 amounts right.",0.4],
+  ["It never counted a loan as free money. When a name is unclear, it asks you.",0.7]]},
+ {"scene":"plan","pre":0.3,"lines":[
+  ["It's for high school seniors, and the counselors who help them. Families never pay.",0.4],
+  ["The plan is to sell schools a counselor pack. I'd test a price of $199 a year, with three free pilots this spring.",0.7]]},
+ {"scene":"end","pre":0.3,"lines":[
+  ["Still Owed is free, and it works today. It's a reading aid, not financial advice.",0.4],
+  ["It was made with the assistance of Claude Code, and this voice is synthetic.",1.6]]}
+]

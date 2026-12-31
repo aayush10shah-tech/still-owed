@@ -4,7 +4,7 @@ from kokoro_onnx import Kokoro
 k = Kokoro("work/kokoro-v1.0.int8.onnx", "work/voices-v1.0.bin")
 SR = 24000
 def spoken(t):
-    for a, b in [("TypeScript", "TypeScript"), ("AI", "A I")]: t = t.replace(a, b)
+    for a, b in [("$1,900", "one thousand nine hundred dollars"), ("$30,900", "thirty thousand nine hundred dollars"), ("$199", "a hundred ninety nine dollars"), ("136", "a hundred thirty six"), ("2025", "twenty twenty five"), ("1 of 10", "one of ten"), ("uAspire", "you aspire"), ("PDF", "P D F"), ("Unsubsidized L.", "Unsubsidized, ell.")]: t = t.replace(a, b)
     return re.sub(r"(\d+)%", r"\1 percent", t)
 def trim(x, th=0.006):
     idx = np.where(np.abs(x) > th)[0]
