@@ -87,6 +87,8 @@ export function analyze({ items, text }, typed = 0) {
   else if (missing.length && costs.length) ask.push(`The offer does not list ${join(missing)}. What does the college estimate for ${missing.length > 1 ? 'each of these' : 'this'}?`);
   const bad = claims.find((c) => c.extra?.length);
   if (bad) ask.push(`The offer says “${bad.label}: ${money(bad.amount)}”. That figure takes off ${words(bad)}. Can you confirm the price after grants and scholarships only?`);
+  const odd = claims.find((c) => !c.solved);
+  if (odd && coa && gift) ask.push(`The offer says “${odd.label}: ${money(odd.amount)}”, but its own lines give ${money(net)} after grants and scholarships. Which is right?`);
   for (const u of of('unsure')) ask.push(`Is “${u.label}” (${money(u.amount)}) a grant, a loan or something else?`);
   if (hidden.length) ask.push(`Can you confirm that ${join(hidden.map((h) => `“${h.label}”`))} ${hidden.length > 1 ? 'are loans' : 'is a loan'} that I would repay?`);
   if (gift) ask.push('Which grants and scholarships renew every year, for how many years, and what grades do I need to keep them?');

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Still Owed</title>
+<meta name="description" content="Paste a college’s financial aid offer. See which lines are free money and which are loans, how the letter reached its bottom line, and the price you would really pay.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%232a3bd1'/><path d='M4 5h8M4 8h8' stroke='white' stroke-width='1.6'/><path d='M4 11.5h5' stroke='%23ff8f78' stroke-width='2.4'/></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="blue band">
+  <div class="top"><b class="brand">Still Owed</b><button id="add" class="main">Add your offer</button></div>
+  <h1>Some of that “aid” is a loan.</h1>
+  <p class="lead">Paste a college’s financial aid offer. See what is free, what you would borrow, and what you would still owe. It stays on your device.</p>
+  <nav id="tabs" aria-label="Offers"></nav>
+  <div class="desk">
+    <article id="paper" aria-label="The offer, marked"></article>
+    <section id="answer" aria-live="polite"></section>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="lines-band">
+    <h2>Every line, and why</h2>
+    <p class="note">A list of rules reads each name. If one is wrong, change it, and every number follows.</p>
+    <div id="lines"></div>
+  </section>
+  <section class="band tint" id="rewrite-band">
+    <div class="split">
+      <div>
+        <h2>The letter, written clearly</h2>
+        <p class="note">Same offer, in the order that federal guidance recommends: the whole cost, then free money, then the price, then ways to pay it.</p>
+        <button id="print">Print this page</button>
+      </div>
+      <article id="clear"></article>
+    </div>
+  </section>
+  <section class="band" id="checks-band">
+    <h2 id="score"></h2>
+    <p class="note">Ten practices from the U.S. Government Accountability Office. The percentages are its estimate of how many colleges miss each one, from offers for 2021–22.</p>
+    <ol id="checks"></ol>
+  </section>
+  <section class="band coral" id="ask-band">
+    <div class="split">
+      <div>
+        <h2>What to ask the aid office</h2>
+        <p class="note">Written from what this letter leaves out. Copy it, change it, send it yourself.</p>
+        <button id="copy">Copy as an email</button> <span id="copied" role="status"></span>
+      </div>
+      <ol id="ask"></ol>
+    </div>
+  </section>
+  <section class="band" id="compare-band">
+    <h2 id="compare-title">Side by side</h2>
+    <p class="note" id="compare-note"></p>
+    <div id="compare"></div>
+  </section>
+</main>
+
+<footer class="band ink">
+  <div class="split">
+    <div>
+      <h2>Limits</h2>
+      <p>This is a reading aid, not financial advice. It can misread a line, so check it against your letter. It reads pasted text and PDFs that contain text, not photos or scans. The ten checks look for words and numbers; they are not GAO’s own review of a letter. The price is for one year. Colleges can change offers and raise costs.</p>
+      <p>Loan limits and rates are the federal ones for 2026–27: $5,500 a year for a first-year dependent student at 6.52%, and $20,000 a year for new Parent PLUS borrowers at 9.07%.</p>
+    </div>
+    <div>
+      <h2>Sources</h2>
+      <p><a href="https://www.gao.gov/products/gao-23-104708">GAO, Financial Aid Offers, 2022</a>. <a href="https://www.uaspire.org/getattachment/c370b855-eae5-4a48-b5dd-56055effb412/Caution-Prices-May-Vary-Dec-2025.pdf">uAspire, Caution: Prices May Vary, 2025</a>. <a href="https://www.uaspire.org/getattachment/fdc6e2a5-e4fc-4390-ae17-de4b9b9df9da/Decoding-the-Cost-of-College.pdf">New America and uAspire, Decoding the Cost of College, 2018</a>. <a href="https://studentaid.gov/understand-aid/types/loans/interest-rates">Federal Student Aid, loan rates</a>.</p>
+      <p>Made by Aayush Shah with the assistance of Claude Code. <a href="https://github.com/aayush10shah-tech/still-owed">Code, tests and accuracy results</a>. No account, no tracking, no AI reading your letter.</p>
+    </div>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-t">
+  <form method="dialog" id="form">
+    <h2 id="dlg-t">Add your offer</h2>
+    <label for="f-name">College</label>
+    <input id="f-name" autocomplete="off" placeholder="Name of the college">
+    <label for="f-text">The offer</label>
+    <textarea id="f-text" rows="9" placeholder="Open the offer in your student portal, select everything, copy, and paste it here. You can leave out your name and ID."></textarea>
+    <p class="file"><label for="f-file" class="btn">Or choose a PDF</label><input id="f-file" type="file" accept="application/pdf,.pdf,.txt"> <span id="f-msg" role="status">The file is read in this page and never sent.</span></p>
+    <label for="f-cost">Full yearly cost, if the letter does not give it <span>(optional)</span></label>
+    <input id="f-cost" inputmode="numeric" autocomplete="off" placeholder="Look for “cost of attendance” on the college’s website">
+    <p class="acts"><button value="cancel" formnovalidate>Cancel</button> <button value="ok" class="main" id="f-ok">Read it</button></p>
+  </form>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

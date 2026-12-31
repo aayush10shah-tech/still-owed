@@ -31,15 +31,18 @@ export function segments(line) {
 export function yearly(amounts, header) {
   const n = amounts.length, last = amounts[n - 1], sum = amounts.slice(0, -1).reduce((a, b) => a + b, 0);
   if (n === 1) return { amount: last, how: 'one' };
+  if (header && !header.total && n === header.terms) return { amount: sum + last, how: 'added' };
+  if (n === 2 && sum === last) return { amount: last, how: header?.total ? 'column' : 'guess' };
   if (Math.abs(sum - last) <= 2) return { amount: last, how: 'total' };
   if (n > 2 && Math.abs(amounts[0] - (sum + last - amounts[0])) <= 2) return { amount: amounts[0], how: 'total' };
   if (header?.total) return { amount: last, how: 'column' };
-  if (header?.terms >= 2 || (n === 2 && Math.abs(amounts[0] - amounts[1]) <= 1)) return { amount: sum + last, how: 'added' };
   return { amount: last, how: 'guess' };
 }
 
 // "($91,956 minus $77,800)" shows the working, not a new amount.
 const FORMULA = /\([^()]*\$[^()]*(?:minus|less|[-–−+])\s*\$[^()]*\)/gi;
+const ENDS = /\b(is|are|was|were|be|to|of|this amount|per month|monthly|per month payment)$/i;
+const MORE = /^(subsidized|unsubsidized|loan|fee|grant|insurance|scholarship|opportunity|waiver|optional)\b/i;
 const STOP = /^(of|per|or|and|the|to|a|an|is|for|minus|less|plus|from|at|by|in|on|with|only|approximately|about|\W)+$/i;
 const PROSE = /\b(up to|you (can|may|must|will)|please|contact|click|visit|if you|subject to|in order to)\b/i;
 
@@ -57,17 +60,23 @@ export function parse(text) {
     }
     for (const s of segs) {
       if (!s.amounts.length) {
+        // "Federal Direct Parent  $665" and then "Loan (01)" on the next line: one name on two lines.
+        const prev = items.at(-1);
+        if (prev && row - prev.rows.at(-1) === 1 && s.label.split(' ').length <= 5 && MORE.test(s.label)) {
+          const label = `${prev.label} ${s.label}`;
+          prev.rows.push(row); Object.assign(prev, { label, kind: undefined, hidden: undefined }, classify(label, prev.under, prev.amounts.length > 2)); prev.read = prev.type; continue;
+        }
         const h = headingType(s.label), c = classify(s.label);
         if (h && s.label.split(' ').length <= 14 && !(c.type !== 'unsure' && /\b(federal|direct|pell|stafford)\b/i.test(s.label))) under = h;
-        pending = s.label.split(' ').length <= 9 ? { label: s.label, row } : null; continue;
+        pending = s.label.split(' ').length <= (c.type === 'claim' ? 20 : 9) ? { label: s.label, row } : null; continue;
       }
       let label = s.label, rows = [row];
       if (!/[a-z]{2,}/i.test(label)) {
         if (pending && row - pending.row <= 2) { label = pending.label; rows = [pending.row, row]; } else { skipped.push({ row, text: clean(line) }); continue; }
       }
       pending = null;
-      const c = classify(label, under), words = label.split(' ').length;
-      const sentence = words > (['total', 'claim'].includes(c.type) ? 20 : 11) || /[a-z]{4,}[.;] [A-Z]/.test(label) || (words > 6 && PROSE.test(label));
+      const c = classify(label, under, s.amounts.length > 2), words = label.split(' ').length;
+      const sentence = words > (['total', 'claim'].includes(c.type) ? 20 : 11) || /[a-z]{4,}[.;] [A-Z]/.test(label) || (words > 6 && PROSE.test(label)) || (ENDS.test(label) && !['total', 'claim', 'info'].includes(c.type));
       const bare = !s.sure && ['unsure', 'info'].includes(c.type);   // "Page 344" is not money
       if (bare || /^[a-z].*\.$/.test(label) || sentence || STOP.test(label.replace(/\s/g, '') && label) || /\bup to\b/i.test(label) || /^(per|an?) (credit|hour|unit|month|week)/i.test(s.after ?? '')) { skipped.push({ row, text: clean(line) }); continue; }
       const y = yearly(s.amounts, header);

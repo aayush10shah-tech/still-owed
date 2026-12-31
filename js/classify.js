@@ -7,8 +7,8 @@
 
 const has = (re, s) => { const m = re.exec(s); return m ? m[0].trim() : null; };
 
-const CLAIM = /\bnet (price|cost|costs|amount|balance|due)\b|\b(remaining|outstanding|unmet|uncovered)\b.*\b(cost|costs|balance|need|amount|expenses?)\b|\b(cost|costs|balance|need|amount|expenses?)\b.*\b(remaining|outstanding|not covered|left)\b|\bremaining\b\s*$|out[- ]of[- ]pocket|\bbalance (due|owed)\b|\b(estimated|total) (balance|bill|amount due)\b|\b(costs?|balance|price|amount|total)\b.*[ (](after|less|minus) .*(aid|awards?|grants?|scholarships?|loans?|gift)|(amount|what) you(r family)? (will |may |would )?(pay|owe)|\bfamily (pays|responsibility)\b|\bunmet need\b/i;
-const NEED = /\b(EFC|SAI)\b|expected family contribution|student aid index|estimated family contribution|\b(financial|initial|demonstrated) need\b|^\s*need\s*:?\s*$/i;
+const CLAIM = /\bnet (price|cost|costs|amount|balance|due)\b|\b(remaining|outstanding|unmet|uncovered)\b.*\b(cost|costs|balance|need|amount|expenses?)\b|\b(cost|costs|balance|need|amount|expenses?)\b.*\b(remaining|outstanding|not covered|left)\b|\bremaining\b\s*$|out[- ]of[- ]pocket|\bbalance (due|owed)\b|\b(estimated|total) (balance|bill|amount due)\b|\b(costs?|balance|price|amount|total)\b.*[ (](after|less|minus) .*(aid|awards?|grants?|scholarships?|loans?|gift)|(amount|what) you(r family)? (will |may |would )?(pay|owe)|\bfamily (pays|responsibility|obligation)\b|\bunmet need\b/i;
+const NEED = /\b(EFC|SAI)\b|expected family contribution|\b(parent|student|family)\w*(\(s\))?['’]?s?['’]? (contribution|share)\b|student aid index|estimated family contribution|\b(financial|initial|demonstrated) need\b|^\s*need\s*:?\s*$/i;
 const COA = /cost of attendance|\bCOA\b|\btotal\b.*\b(cost|costs|expenses|budget)\b|\btotal (estimated )?(cost|costs|expenses|budget)\b|\b(estimated|student) (student )?budget\b/i;
 const TOTAL = /\b(sub-?)?totals?\b|\ball aid\b|\bsum of\b/i;
 
@@ -18,7 +18,7 @@ const PLUS = /\bplus\b/i;
 const WORK = /^work$|work[- ]?study|\bwork ?st\w*|\bfws(p)?\b|\b(student|campus) (employment|job)s?\b|\bemployment\b/i;
 const GIFT_LOANWORD = /\b(no[- ]loan|loan[- ](replacement|free))\b.*\b(grant|scholarship|award)\b/i;
 const LOAN = /\bloans?\b|\bloa\b|\bln\b|\blo\s*$|\bstafford\b|\bstaf+r?d?\.?\b|\bunsub\w*|\bun-?sub\w*|\bdunsub\b|\busub\b|\bsubsid(i[sz]ed|zd|ize)?\b|\bsub\b|\bperkins\b|\bdirect uns\b|\buns stafford\b|\bborrow\w*/i;
-const GIFT = /\bsupp?\w*\.? ed\w*\.? ?op\w*|\bfed\w*\.? supp\w* ed\w*|\bgrants?\b|\bgrnt\b|\bscholar\w*|\bschlr?s?h?p?\b|\bpell\b|\bf?seog\b|\bwaivers?\b|\bremission\b|\bmerit\b|\bfellowship\b|\bbursary\b|\btuition (exchange|discount|award|benefit)\b|\bdiscount\b|\bgift\b|\bpromise\b/i;
+const GIFT = /\bsupp?\w*\.? ed\w*\.? ?op\w*|\bfed\w*\.? supp\w* ed\w*|(?<!i)grants?\b|\bgrnt\b|\bscholar\w*|\bschlr?s?h?p?\b|\bpell\b|\bf?seog\b|\bwaivers?\b|\bremission\b|\bmerit\b|\bfellowship\b|\bbursary\b|\b(tuition (exchange|discount|award|benefit|assistance|credit)|assistance program|TAP)\b|\bdiscount\b|\bgift\b|\bpromise\b/i;
 
 const COSTS = [
   ['tuition', 'direct', /\btuition\b/i],
@@ -55,8 +55,8 @@ export function headingType(text) {
   return null;
 }
 
-/** Classify a label. `under` is the type of the nearest heading above it. */
-export function classify(raw, under = null) {
+/** Classify a label. `under` is the type of the nearest heading above it; `table` means the line sits in a table of terms. */
+export function classify(raw, under = null, table = false) {
   const s = raw.replace(/\s+/g, ' ').replace(/[*†‡]+/g, '').trim();
   const r = (type, why, extra = {}) => ({ type, why, ...extra });
   let w;
@@ -87,7 +87,7 @@ export function classify(raw, under = null) {
   }
   if ((w = has(GIFT, s))) return r('gift', `“${w}” is money you do not repay.`);
   const costs = costsIn(s);
-  if (costs.length) return r('cost', 'A cost of going.', { costs });
+  if (costs.length && !(table && under === 'gift')) return r('cost', 'A cost of going.', { costs });
   if (under === 'gift') return r('gift', 'It sits under a heading for grants and scholarships.', { byHeading: true });
   if (under === 'loan') return r('loan', 'It sits under a heading for loans, so it is counted as one.', { kind: 'other', hidden: true, byHeading: true });
   if (under === 'work') return r('work', 'It sits under a heading for work-study.', { byHeading: true });

@@ -1,0 +1,414 @@
+[
+ {
+  "name": "Wenatchee Valley College 2026-27",
+  "url": "https://wvc.edu/apply/fund-your-education/financial-aid/media/documents/26-27-sample-aid-letter.pdf",
+  "text": [
+   "Grants/Scholarships\tFall 2026\tWinter 2027\tSpring 2027\tSummer 2027\tAnnual",
+   "Federal Pell Grant\t$2,465.00\t$2,465.00\t$2,465.00\t$0.00\t$7,395.00",
+   "Federal Suppl Educ Opp Grant\t$200.00\t$200.00\t$200.00\t$0.00\t$600.00",
+   "WA College Grant\t$2,622.00\t$2,622.00\t$2,622.00\t$0.00\t$7,866.00",
+   "Total Grants/Scholarships\t$5,287.00\t$5,287.00\t$5,287.00\t$0.00\t$15,861.00",
+   "Other Funding\tFall 2026\tWinter 2027\tSpring 2027\tSummer 2027\tAnnual",
+   "Total Other Funding\t$0.00\t$0.00\t$0.00\t$0.00\t$0.00",
+   "Your Estimated Net Price - The difference between unmet need and all grants/scholarships/other funding:",
+   "$14,586",
+   "Loans\tFall 2026\tWinter 2027\tSpring 2027\tSummer 2027\tAnnual",
+   "Total Loans\t$0.00\t$0.00\t$0.00\t$0.00\t$0.00",
+   "Estimated outstanding costs not covered by grants, scholarships, other funding and loans:\t$14,586",
+   "Work Study\tFall 2026\tWinter 2027\tSpring 2027\tSummer 2027\tAnnual",
+   "Total Work Study\t$0.00\t$0.00\t$0.00\t$0.00\t$0.00"
+  ],
+  "lines": [
+   [
+    "Federal Pell Grant",
+    7395,
+    "gift"
+   ],
+   [
+    "Federal Suppl Educ Opp Grant",
+    600,
+    "gift"
+   ],
+   [
+    "WA College Grant",
+    7866,
+    "gift"
+   ]
+  ]
+ },
+ {
+  "name": "St. Thomas Aquinas College 2024-25",
+  "url": "https://stac.edu/wp-content/uploads/2024/02/Sample-letter-1-24.25.pdf",
+  "text": [
+   "Financial Aid Estimate Package",
+   "2024-25 Tuition & Fees: $39,450",
+   "2024-25 Room & Board: $17,080",
+   "2024-25 Total Estimated Costs: $56,530",
+   "Your Grants & Scholarships:",
+   "2024-25 St. Thomas Aquinas College Academic Award $12,500",
+   "FAFSA Results:",
+   "2024-25 Student Aid Index (SAI): NO SAI REPORTED",
+   "2024-25 Estimated Federal Pell Grant:\t$",
+   "2024-25 Estimated New York State TAP Grant:",
+   "2024-25 Total College, Federal & State Awards: - $12,500",
+   "2024-25 Cost After All Awards: $44,030",
+   "Your Payment Options",
+   "2024-25 Estimated Federal Student Loan:\t-",
+   "2024-25 Estimated Private Student Loan, or Parent Loan, or Family Obligation:\t$44,030"
+  ],
+  "lines": [
+   [
+    "2024-25 St. Thomas Aquinas College Academic Award",
+    12500,
+    "gift"
+   ]
+  ]
+ },
+ {
+  "name": "Unnamed college 2017-18, a scan in a uAspire report",
+  "url": "https://na-production.s3.amazonaws.com/documents/uAspire_-_Appendix_A_Award_Letters_Three_Examples.pdf",
+  "text": [
+   "Source\tFall\tSpring\t· Total",
+   "Honors Scholarship\t$500\t$500\t$1,000,",
+   "Estimated State MassGRANT\t$700\t$700\t$1,400,,",
+   "Federal Pell Grant\t$2,960\t$2,960\t$5,920-",
+   "Federal Supp Ed Opp Grant\t$50\t$50\t$100,.",
+   "Financial Aid Tuition Waiver\t$350\t$350\t$700�",
+   "Student Fee Grant\t$1,300\t$1,300\t$2,600--.",
+   "Federal Work Study\tYes No_\t$800\t$800\t([�\\ ---,,J",
+   "Mass No Interest Loan Yes_No_\t$600\t$600\t$1,200",
+   "Federal Direct Stafford Loan Yes\tNo\t$1,750\t$1,750\t$3,500",
+   "Fed Direct Unsub StaffQrd Loan Yes_No\t$1,000\t$1,000\t$2,000",
+   "Total\t$10,010\t$10,010\t$20,020"
+  ],
+  "lines": [
+   [
+    "Honors Scholarship",
+    1000,
+    "gift"
+   ],
+   [
+    "Estimated State MassGRANT",
+    1400,
+    "gift"
+   ],
+   [
+    "Federal Pell Grant",
+    5920,
+    "gift"
+   ],
+   [
+    "Federal Supp Ed Opp Grant",
+    100,
+    "gift"
+   ],
+   [
+    "Financial Aid Tuition Waiver",
+    700,
+    "gift"
+   ],
+   [
+    "Student Fee Grant",
+    2600,
+    "gift"
+   ],
+   [
+    "Federal Work Study",
+    1600,
+    "work"
+   ],
+   [
+    "Mass No Interest Loan",
+    1200,
+    "loan"
+   ],
+   [
+    "Federal Direct Stafford Loan",
+    3500,
+    "loan"
+   ],
+   [
+    "Fed Direct Unsub Stafford Loan",
+    2000,
+    "loan"
+   ]
+  ]
+ },
+ {
+  "name": "SUNY Geneseo 2025-26",
+  "url": "https://www.geneseo.edu/financial_aid/understanding-your-financial-aid-award-letter/",
+  "text": [
+   "Grants\tAmount\tStatus",
+   "Federal Pell Grant\t$5,545.00\t(Actual)",
+   "NYS Tuition Assistance Program\t$3,532.00\t(Estimated)",
+   "SUNY Tuition Credit\t$907.00\t(Estimated)",
+   "Scholarships\tAmount\tStatus",
+   "Geneseo Presidential Scholarship\t$2,000.00\t(Actual)",
+   "Loans\tAmount\tStatus",
+   "Federal Direct Subsidized Loan\t$3,500.00\t(Offered)",
+   "Federal Direct Unsubsidized Loan\t$2,000.00\t(Offered)",
+   "Federal Work Study (not deducted from the estimated costs)\tAmount\tStatus",
+   "Federal Work Study\t$2,200.00\t(Offered)",
+   "Your estimated costs for the upcoming year are listed below.",
+   "Estimated Direct Costs\tAmount",
+   "Comprehensive & College Fees\t$1,953.00",
+   "Meal Plan Rate\t$6,448.00",
+   "New York State Tuition\t$7,070.00",
+   "On-Campus Room Rate\t$9,960.00",
+   "Total\t$25,431.00",
+   "Estimated Direct Net Costs\tAmount",
+   "Total Direct Costs\t$25,431.00",
+   "Total Grants and Scholarships\t$11,984.00",
+   "Subtotal\t$13,447.00",
+   "Loans\t$5,500.00",
+   "Remaining Costs\t$7,947.00"
+  ],
+  "lines": [
+   [
+    "Federal Pell Grant",
+    5545,
+    "gift"
+   ],
+   [
+    "NYS Tuition Assistance Program",
+    3532,
+    "gift"
+   ],
+   [
+    "SUNY Tuition Credit",
+    907,
+    "gift"
+   ],
+   [
+    "Geneseo Presidential Scholarship",
+    2000,
+    "gift"
+   ],
+   [
+    "Federal Direct Subsidized Loan",
+    3500,
+    "loan"
+   ],
+   [
+    "Federal Direct Unsubsidized Loan",
+    2000,
+    "loan"
+   ],
+   [
+    "Federal Work Study",
+    2200,
+    "work"
+   ]
+  ]
+ },
+ {
+  "name": "UC Irvine 2014-15",
+  "url": "https://oceandiscoveryinstitute.org/wp-content/uploads/2021/03/uc-award-letter-examples.pdf",
+  "text": [
+   "Gift Aid",
+   "Cal Grant A\t$12,192.00 Confirmed",
+   "Federal Pell Grant\t$1,080.00 Confirmed",
+   "UC Irvine Grant\t$2,588.00 Accepted",
+   "Total Gift Aid\t$15,860.00",
+   "Loans",
+   "University Loan\t$1,500.00",
+   "Federal Direct Loan\t$5,443.00 Accepted",
+   "Subsidized (01)",
+   "Federal Direct Loan\t$1,979.00 Accepted",
+   "Unsubsidized (01)",
+   "Federal Direct Parent\t$665.00 Accepted",
+   "Loan (01)",
+   "Federal Direct Parent\t$4,428.00 Accepted",
+   "Loan Optional (01)",
+   "Federal Direct PLUS Loan\t$27.00 Accepted",
+   "Fee",
+   "Federal Direct PLUS Loan\t$198.00 Accepted",
+   "Fee Optional",
+   "Federal Direct Subsidized\t$57.00 Accepted",
+   "Loan Fee",
+   "Federal Direct\t$21.00 Accepted",
+   "Unsubsidized Loan Fee",
+   "Total Loans\t$14,318.00",
+   "Other",
+   "Estimated Undergraduate\t$466.00 Confirmed",
+   "Health Insurance Waiver",
+   "Undergrad Health\t$932.00 Accepted",
+   "Insurance Waiver",
+   "Total Other Aid\t$1,398.00",
+   "Total Aid in My Aid\t$31,576.00"
+  ],
+  "lines": [
+   [
+    "Cal Grant A",
+    12192,
+    "gift"
+   ],
+   [
+    "Federal Pell Grant",
+    1080,
+    "gift"
+   ],
+   [
+    "UC Irvine Grant",
+    2588,
+    "gift"
+   ],
+   [
+    "University Loan",
+    1500,
+    "loan"
+   ],
+   [
+    "Federal Direct Loan Subsidized",
+    5443,
+    "loan"
+   ],
+   [
+    "Federal Direct Loan Unsubsidized",
+    1979,
+    "loan"
+   ],
+   [
+    "Federal Direct Parent Loan",
+    665,
+    "plus"
+   ],
+   [
+    "Federal Direct Parent Loan Optional",
+    4428,
+    "plus"
+   ],
+   [
+    "Federal Direct PLUS Loan Fee",
+    27,
+    "cost"
+   ],
+   [
+    "Federal Direct PLUS Loan Fee Optional",
+    198,
+    "cost"
+   ],
+   [
+    "Federal Direct Subsidized Loan Fee",
+    57,
+    "cost"
+   ],
+   [
+    "Federal Direct Unsubsidized Loan Fee",
+    21,
+    "cost"
+   ],
+   [
+    "Estimated Undergraduate Health Insurance Waiver",
+    466,
+    "gift"
+   ],
+   [
+    "Undergrad Health Insurance Waiver",
+    932,
+    "gift"
+   ]
+  ]
+ },
+ {
+  "name": "UCLA 2014-15",
+  "url": "https://oceandiscoveryinstitute.org/wp-content/uploads/2021/03/uc-award-letter-examples.pdf",
+  "text": [
+   "Grants & Scholarships\tFall\tWinter\tSpring\tTotal\tDecision",
+   "UCLAACHIEVEMENT SCHOLARSHIP\t$3,000.00\t$3,000.00\t$3,000.00\t$9,000.00\tAccepted",
+   "CAL GRANT A\t$1,143.00\t$1,143.00\t$1,143.00\t$3,429.00\tUndecided",
+   "UNIVERSITYGRANT\t$888.66\t$888.66\t$888.68\t$2,666.00\tAccepted",
+   "UNIVSUPPLEMENTAL GRANT\t$0.00\t$0.00\t$917.00\t$917.00\tAccepted",
+   "UNIVERSITYREGISTRATION FEE\t$62.00\t$62.00\t$62.00\t$186.00\tAccepted",
+   "FEDERAL PELL GRANT\t$917.00\t$916.00\t$0.00\t$1,833.00\tAccepted",
+   "FED ACADEMIC COMPET GRANT YR1\t$250.00\t$250.00\t$250.00\t$750.00\tUndecided",
+   "FED ACADEMIC COMPET GRANT YR2\t$433.33\t$433.33\t$433.34\t$1,300.00\tUndecided",
+   "FEDERAL SMART GRANT YR3\t$1,333.33\t$1,333.33\t$1,333.34\t$4,000.00\tUndecided",
+   "FEDERAL SMART GRANT YR4\t$1,333.33\t$1,333.33\t$1,333.34\t$4,000.00\tUndecided",
+   "Loans & Work Study\tFall\tWinter\tSpring\tTotal\tDecision",
+   "FED WORK-STUDYJOB OPPORTUNITY\t$666.66\t$666.66\t$666.68\t$2,000.00\tAccepted",
+   "FEDERAL PERKINS LOAN\t$300.00\t$300.00\t$300.00\t$900.00\tUndecided",
+   "DIRECT SUBSIDIZED LOAN\t$1,754.33\t$1,754.33\t$1,754.34\t$5,263.00\tAccepted",
+   "You have decided to accept this amount:\t$5,263.00",
+   "DIRECT PARENT PLUS LOAN\t$9,000.00\t$9,000.00\t$0.00\t$18,000.00\tUndecided",
+   "PRIVATE LOAN\t$3,467.00\t$3,467.00\t$3,467.00\t$10,401.00\tAccepted"
+  ],
+  "lines": [
+   [
+    "UCLAACHIEVEMENT SCHOLARSHIP",
+    9000,
+    "gift"
+   ],
+   [
+    "CAL GRANT A",
+    3429,
+    "gift"
+   ],
+   [
+    "UNIVERSITYGRANT",
+    2666,
+    "gift"
+   ],
+   [
+    "UNIVSUPPLEMENTAL GRANT",
+    917,
+    "gift"
+   ],
+   [
+    "UNIVERSITYREGISTRATION FEE (listed as a grant)",
+    186,
+    "gift"
+   ],
+   [
+    "FEDERAL PELL GRANT",
+    1833,
+    "gift"
+   ],
+   [
+    "FED ACADEMIC COMPET GRANT YR1",
+    750,
+    "gift"
+   ],
+   [
+    "FED ACADEMIC COMPET GRANT YR2",
+    1300,
+    "gift"
+   ],
+   [
+    "FEDERAL SMART GRANT YR3",
+    4000,
+    "gift"
+   ],
+   [
+    "FEDERAL SMART GRANT YR4",
+    4000,
+    "gift"
+   ],
+   [
+    "FED WORK-STUDY JOB OPPORTUNITY",
+    2000,
+    "work"
+   ],
+   [
+    "FEDERAL PERKINS LOAN",
+    900,
+    "loan"
+   ],
+   [
+    "DIRECT SUBSIDIZED LOAN",
+    5263,
+    "loan"
+   ],
+   [
+    "DIRECT PARENT PLUS LOAN",
+    18000,
+    "plus"
+   ],
+   [
+    "PRIVATE LOAN",
+    10401,
+    "loan"
+   ]
+  ]
+ }
+]

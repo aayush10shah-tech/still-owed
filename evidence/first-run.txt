@@ -1,0 +1,12 @@
+39 of 50 aid lines given the right type (78%). 49 of 50 yearly amounts right. Loans or work counted as free money: 0.
+Unnamed college 2017-18, a scan in a uAspire report: "Estimated State MassGRANT" is gift, read as unsure
+SUNY Geneseo 2025-26: "NYS Tuition Assistance Program" is gift, read as cost
+SUNY Geneseo 2025-26: "SUNY Tuition Credit" is gift, read as cost
+UC Irvine 2014-15: "Federal Direct Parent Loan" is plus, read as loan
+UC Irvine 2014-15: "Federal Direct Parent Loan Optional" is plus, read as loan
+UC Irvine 2014-15: "Federal Direct PLUS Loan Fee" is cost, read as plus
+UC Irvine 2014-15: "Federal Direct PLUS Loan Fee Optional" is cost, read as plus
+UC Irvine 2014-15: "Federal Direct Subsidized Loan Fee" is cost, read as loan
+UC Irvine 2014-15: "Federal Direct Unsubsidized Loan Fee" is cost, read as loan
+UC Irvine 2014-15: "Estimated Undergraduate Health Insurance Waiver" is gift, read as loan
+UCLA 2014-15: "UNIVERSITYREGISTRATION FEE (listed as a grant)" is gift, read as cost
