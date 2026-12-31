@@ -46,4 +46,4 @@ It is a static page with no build step. `python -m http.server` in this folder, 
 
 ## Credits
 
-Built December 31, 2026 by Aayush Shah with the assistance of Claude Code, which did the research, code, writing and video under his direction. No AI runs in the product. [pdf.js](https://github.com/mozilla/pdf.js) (Apache 2.0) reads PDFs. Fonts: Schibsted Grotesk and Source Serif 4 (OFL). MIT licence.
+Built December 31, 2026 by Aayush Shah with the assistance of Claude Code, which did the research, code, writing and video at Aayush's direction. No AI runs in the product. [pdf.js](https://github.com/mozilla/pdf.js) (Apache 2.0) reads PDFs. Fonts: Schibsted Grotesk and Source Serif 4 (OFL). MIT licence.
