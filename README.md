@@ -4,6 +4,8 @@ Paste a college's financial aid offer. See which lines are free money and which 
 
 **Try it:** https://aayush10shah-tech.github.io/still-owed/ (it opens on three made-up offers)
 
+[Demo video](https://youtu.be/dSwcgyXu7rQ) (2:18) and [one-page business brief](https://aayush10shah-tech.github.io/still-owed/brief/StillOwed_Business_Brief.pdf). Made for VentureForge: Winter Break Startup Challenge.
+
 ## The problem
 
 - An estimated 91% of U.S. colleges leave the net price out of their aid offers or make it look lower than it is. [GAO-23-104708, 2022](https://www.gao.gov/products/gao-23-104708)

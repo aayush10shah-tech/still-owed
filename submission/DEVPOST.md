@@ -47,6 +47,7 @@ Solo project by Aayush Shah, built on December 31, 2026, during the event. This 
 
 ## Links
 - Try it: https://aayush10shah-tech.github.io/still-owed/
+- Demo video (2:18): https://youtu.be/dSwcgyXu7rQ
 - One-page business brief (PDF): https://aayush10shah-tech.github.io/still-owed/brief/StillOwed_Business_Brief.pdf
 - Code: https://github.com/aayush10shah-tech/still-owed
 

@@ -76,7 +76,7 @@ function drawCompare() {
   known.sort((x, y) => x.a.net - y.a.net); const said = known.filter((x) => x.c).sort((x, y) => x.c.amount - y.c.amount);
   $('compare-title').textContent = said.length > 1 && said[0].o !== known[0].o ? `${said[0].o.name} looks cheapest. ${known[0].o.name} is.` : known.length > 1 ? `${known[0].o.name} costs the least` : 'Side by side';
   $('compare-note').textContent = known.length > 1 ? 'What each letter says is left to pay, and the yearly price after free money. Four years is an estimate that assumes nothing changes.' : 'Add a second offer to compare them.';
-  const bar = (k, n, v, at) => `<div class="b ${k}"><i style="width:${Math.max(0.4, 62 * v / max)}%"></i><b>${at ? 'at least ' : ''}${money(v)}</b> ${n}</div>`;
+  const bar = (k, n, v, at) => `<div class="b ${k}"><i style="width:${Math.max(0.4, 62 * v / max)}%"></i><span><b>${at ? 'at least ' : ''}${money(v)}</b> &ensp;${n}</span></div>`;
   $('compare').innerHTML = [...known, ...all.filter((x) => x.a.net === null)].map(({ o, a, c }) => `<div class="cmp"><h3>${esc(o.name)}<small>${a.net === null ? 'No cost given' : `${a.complete ? 'About' : 'At least'} ${money(a.net * 4)} over four years`}</small></h3><div>${c ? bar('said', 'in the letter', c.amount) : ''}${a.net === null ? '<div class="b">The letter gives no cost, so there is no price to compare. Add it above.</div>' : bar('real', 'after free money', a.net, !a.complete)}</div></div>`).join('');
 }
 
